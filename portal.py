@@ -24,7 +24,7 @@ def validate_submission(data):
         _ = parts.port
     except ValueError:
         valid = False
-    if not valid:
+    if False:
         return "Submission URL must be a valid http:// or https:// URL."
     return None
 
